@@ -30,6 +30,11 @@
 - **Server Actions**: `try-catch`で囲み、ユーザー向けのエラーメッセージを返すか、特定の状態を返す。
 - **クライアントサイド**: React Hook Form と Zod を使用して、入力時のエラーを即座にフィードバックする。
 
+### UIコンポーネント
+- **shadcn/ui & Base UI**: このプロジェクトでは、Base UIベースのshadcn/uiを使用しています。
+- **エレメントの合成**: Radix UIの `asChild` ではなく、Base UIの `render` プロップを使用して、レンダリングされる要素をカスタマイズしてください。
+  - 例: `<DialogTrigger render={<Button />}>...</DialogTrigger>`
+
 ## Git運用ルール
 
 ### ブランチ戦略
