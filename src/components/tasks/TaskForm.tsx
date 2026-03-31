@@ -24,7 +24,6 @@ interface TaskFormProps {
 }
 
 export function TaskForm({ initialData, onSuccess }: TaskFormProps) {
-  const router = useRouter();
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
 
